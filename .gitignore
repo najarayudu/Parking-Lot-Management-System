@@ -1,0 +1,9 @@
+# Compiled output
+parking_mgmt
+parking_mgmt.exe
+*.o
+
+# Runtime data (created by the application)
+parking.txt
+vehicles.txt
+parking_history.txt
